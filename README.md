@@ -13,7 +13,7 @@
     <td width="700px">
       <div align="justify">
         Disciplina do curso de Ciência da Computação da PUC Minas</br>
-        2°Sem 2026  
+        2°Sem 2026</br>
         1°Sem 2027
       </div>
     </td>
