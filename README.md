@@ -14,6 +14,7 @@
       <div align="justify">
         Disciplina do curso de Ciência da Computação da PUC Minas</br>
         2°Sem 2026
+        1°Sem 2027
       </div>
     </td>
     <td>
@@ -37,7 +38,7 @@
 #### Links úteis:
 
 ##### Calendário Acadêmico
-- 📅 [Calendário Acadêmico 2026 - PUC Minas](https://github.com/user-attachments/files/24117743/calendario-academico-2026.pdf)
+- 📅 [Calendário Acadêmico 2027 - PUC Minas](https://github.com/user-attachments/files/35641019/calendario-academico-2027.pdf)
 
 ##### 📚 Referências gerais
 
