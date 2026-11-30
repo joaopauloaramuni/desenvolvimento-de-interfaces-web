@@ -244,7 +244,7 @@ Com o selo **GitHub Pro** 🏅 ativo na sua conta (obtido no passo a passo anter
 -----
 
 <div align="center">
-  <img width="70%" alt="pucminas" src="https://joaopauloaramuni.github.io/image/engsoft2.svg?raw=true"/>
+  <img width="70%" alt="pucminas" src="https://joaopauloaramuni.github.io/image/cc.svg?raw=true"/>
 </div>
 
 -----
