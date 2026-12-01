@@ -243,6 +243,82 @@ Com o selo **GitHub Pro** 🏅 ativo na sua conta (obtido no passo a passo anter
 
 -----
 
+#### 🖼️ Imagens sugeridas para telas de Login:
+
+| **Opção 1** | **Opção 2** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/java-imgs/SecureLoginPUC_2/imgs/apc-login-bg-2.png" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/puc2.jpg" width="400px"> |
+| *Fonte: Sistema de Atividades Práticas Curriculares (APC)* | *Brasão PUC Minas fundo azul* |
+
+| **Opção 3** | **Opção 4** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/FUNDOCOREU2.png" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/fundo_teams_icei.jpg" width="400px"> |
+| *Fonte: Fundo Teams ICEI 1* | *Fonte: Fundo Teams ICEI 2* |
+
+| **Opção 5** | **Opção 6** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/PUC-foto.jpg" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/PUC-foto-2.jpg" width="400px"> |
+| *Foto 1: Campus Coração Eucarístico* | *Foto 2: Campus Coração Eucarístico* |
+
+| **Opção 7** | **Opção 8** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/PUC-600x400.jpg" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/PUC-foto-3.jpg" width="400px"> |
+| *Foto 3: Campus Coração Eucarístico* | *Foto 4: Campus Coração Eucarístico* |
+
+| **Opção 9** | **Opção 10** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/PUC-foto-4.jpg" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/PUC-foto-5.jpg" width="400px"> |
+| *Foto 5: Campus Coração Eucarístico* | *Foto 6: Campus Coração Eucarístico* |
+
+| **Opção 11** | **Opção 12** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/Canvas.webp" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/Presepio2.jpeg" width="400px"> |
+| *Foto 7 - Fonte: Canvas - PUC Minas* | *Foto 8: Igreja e Presépio PUC Minas* |
+
+| **Opção 13** | **Opção 14** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/Presepio.jpeg" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/PUC-foto-7.jpeg" width="400px"> |
+| *Foto 9: Presépio PUC Minas Vertical* | *Foto 10: Campus Coração Eucarístico Vertical* |
+
+| **Opção 15** | **Opção 16** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/PUC-foto-6.jpeg" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/PUC-foto-8.jpg" width="400px"> |
+| *Foto 11: Campus Coração Eucarístico Vertical* | *Foto 12: Campus Coração Eucarístico Vertical* |
+
+| **Opção 17** | **Opção 18** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/PUC-foto-13.jpeg" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/PUC-foto-12.jpeg" width="400px"> |
+| *Foto 13: Cartoon Capela* | *Foto 14: Cartoon Entrada Principal* |
+
+| **Opção 19** | **Opção 20** |
+| :---: | :---: |
+| <img src="https://joaopauloaramuni.github.io/image/PUC-foto-10.jpg" width="400px"> | <img src="https://joaopauloaramuni.github.io/image/PUC-foto-14.png" width="400px"> | 
+| *Foto 15: Novo Jardim da PUC Minas* | *Foto 16: Fundo PUC Coreu Capela - Canvas* |
+
+| **Opção 21** |
+| :---: |
+| <img src="https://joaopauloaramuni.github.io/image/PUC-foto-15.jpg" width="400px"> |
+| *Foto 17: Campus Coração Eucarístico - Frente* |
+
+##### 🧩 Exemplo de uso da imagem em um sistema:
+
+| **Exemplo 1 de Tela de Login** |
+| :--------------------------: |
+| <img src="https://joaopauloaramuni.github.io/java-imgs/SecureLoginPUC_2/imgs/Login.png" width="800px"> |
+| **Projeto:** [SecureLoginPUC_2](https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web/tree/main/PROJETOS/SpringBoot/SecureLoginPUC_2) |
+
+| **Exemplo 2 de Tela de Login** |
+| :--------------------------: |
+| <img src="https://joaopauloaramuni.github.io/image/apc.png" width="800px"> |
+| **Sistema:** [Sistema de Atividades Práticas Curriculares (APC)](https://github.com/joaopauloaramuni/desenvolvimento-e-integracao-de-aplicacoes-web/tree/main/PROJETOS/SpringBoot/SecureLoginPUC_2) |
+
+| **Exemplo 3 de Tela de Login** |
+| :--------------------------: |
+| <img src="https://joaopauloaramuni.github.io/image/fic.png" width="800px"> |
+| **Sistema:** [Ferramenta de Inserção de Conteúdo (FIC)](https://conteudo.virtual.pucminas.br/fic/login) |
+
+-----
+
 <div align="center">
   <img width="70%" alt="pucminas" src="https://joaopauloaramuni.github.io/image/cc.svg?raw=true"/>
 </div>
